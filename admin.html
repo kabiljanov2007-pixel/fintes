@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Dashboard | PowerFit</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6b00'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23000'%3EPF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <div class="admin-shell">
+    <aside class="admin-side" aria-label="Разделы админ-панели">
+      <p class="side-title">Управление</p>
+      <button type="button" data-panel="dashboard" aria-current="true">Дашборд</button>
+      <button type="button" data-panel="users" aria-current="false">Клиенты</button>
+      <button type="button" data-panel="trainers" aria-current="false">Тренеры</button>
+      <button type="button" data-panel="plans" aria-current="false">Абонементы и цены</button>
+      <button type="button" data-panel="schedule" aria-current="false">Расписание</button>
+      <button type="button" data-panel="bookings" aria-current="false">Бронирования</button>
+      <button type="button" data-panel="requests" aria-current="false">Заявки</button>
+      <button type="button" data-panel="news" aria-current="false">Новости</button>
+      <button type="button" data-panel="achievements" aria-current="false">Достижения</button>
+      <p class="side-title">Система</p>
+      <button type="button" data-panel="settings" aria-current="false">Настройки клуба</button>
+    </aside>
+
+    <section class="admin-main" id="main" tabindex="-1">
+      <header>
+        <div>
+          <span class="eyebrow">Admin Dashboard</span>
+          <h1 id="panel-title">Дашборд</h1>
+          <p id="panel-sub">Ключевые показатели клуба</p>
+        </div>
+      </header>
+
+      <!-- Дашборд -->
+      <div class="panel is-active" id="panel-dashboard">
+        <div class="kpi" id="kpi-box" aria-live="polite"></div>
+        <div class="dash-grid">
+          <div class="card" id="chart-box"></div>
+          <div class="card" id="recent-box"></div>
+        </div>
+      </div>
+
+      <!-- Клиенты -->
+      <div class="panel" id="panel-users">
+        <div class="toolbar">
+          <input class="search" type="search" placeholder="Поиск: имя, e-mail, телефон" aria-label="Поиск клиентов" data-search="users">
+          <button class="btn btn-primary btn-sm" type="button" data-add="users">+ Добавить клиента</button>
+        </div>
+        <div class="table-wrap" data-table="users"></div>
+      </div>
+
+      <!-- Тренеры -->
+      <div class="panel" id="panel-trainers">
+        <div class="toolbar">
+          <span class="muted">Фото, био и сертификаты отображаются на главной и в достижениях.</span>
+          <button class="btn btn-primary btn-sm" type="button" data-add="trainers">+ Добавить тренера</button>
+        </div>
+        <div class="table-wrap" data-table="trainers"></div>
+      </div>
+
+      <!-- Абонементы -->
+      <div class="panel" id="panel-plans">
+        <div class="toolbar">
+          <span class="muted">Цены в KGS. Новая цена действует для всех покупок после сохранения.</span>
+          <button class="btn btn-primary btn-sm" type="button" data-add="plans">+ Добавить абонемент</button>
+        </div>
+        <div class="table-wrap" data-table="plans"></div>
+      </div>
+
+      <!-- Расписание -->
+      <div class="panel" id="panel-schedule">
+        <div class="toolbar">
+          <span class="muted">Занятия повторяются каждую неделю по дню недели.</span>
+          <button class="btn btn-primary btn-sm" type="button" data-add="schedule">+ Добавить занятие</button>
+        </div>
+        <div class="table-wrap" data-table="schedule"></div>
+      </div>
+
+      <!-- Бронирования -->
+      <div class="panel" id="panel-bookings">
+        <div class="toolbar">
+          <div class="field" style="margin:0;min-width:220px">
+            <label for="filter-bookings">Статус</label>
+            <select id="filter-bookings" data-filter="bookings">
+              <option value="all">Все</option>
+              <option value="booked">Записан</option>
+              <option value="done">Посещено</option>
+              <option value="cancelled">Отменено</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap" data-table="bookings"></div>
+      </div>
+
+      <!-- Заявки -->
+      <div class="panel" id="panel-requests">
+        <div class="toolbar">
+          <div class="field" style="margin:0;min-width:220px">
+            <label for="filter-requests">Статус</label>
+            <select id="filter-requests" data-filter="requests">
+              <option value="all">Все</option>
+              <option value="new">Новые</option>
+              <option value="in_progress">В работе</option>
+              <option value="closed">Закрытые</option>
+            </select>
+          </div>
+        </div>
+        <div class="table-wrap" data-table="requests"></div>
+      </div>
+
+      <!-- Новости -->
+      <div class="panel" id="panel-news">
+        <div class="toolbar">
+          <span class="muted">Фото необязательно. Без фото карточка выглядит как фирменный блок.</span>
+          <button class="btn btn-primary btn-sm" type="button" data-add="news">+ Добавить новость</button>
+        </div>
+        <div class="table-wrap" data-table="news"></div>
+      </div>
+
+      <!-- Достижения -->
+      <div class="panel" id="panel-achievements">
+        <div class="toolbar">
+          <span class="muted">Кейсы «до/после» и сертификаты тренеров.</span>
+          <button class="btn btn-primary btn-sm" type="button" data-add="achievements">+ Добавить достижение</button>
+        </div>
+        <div class="table-wrap" data-table="achievements"></div>
+      </div>
+
+      <!-- Настройки -->
+      <div class="panel" id="panel-settings">
+        <div class="card" style="padding:28px;max-width:760px" data-settings-box></div>
+        <div class="card" style="padding:28px;max-width:760px;margin-top:22px;border-color:rgba(255,77,79,.45)">
+          <h3 style="color:var(--danger)">Опасная зона</h3>
+          <p class="muted">Сбросит все данные демо-версии (клиентов, записи, абонементы) к исходным и выйдет из аккаунта.</p>
+          <button class="btn btn-danger btn-sm" type="button" data-reset>Сбросить демо-данные</button>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="js/core/store.js" defer></script>
+  <script src="js/core/services.js" defer></script>
+  <script src="js/core/auth.js" defer></script>
+  <script src="js/core/ui.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/pages/admin.js" defer></script>
+</body>
+</html>

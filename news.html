@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Новости, акции и марафоны | PowerFit</title>
+  <meta name="description" content="Новые программы, акции и марафоны фитнес-клуба PowerFit в Бишкеке.">
+  <meta property="og:title" content="Новости PowerFit">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6b00'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23000'%3EPF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Новости клуба</span>
+        <h1>Программы, акции, марафоны</h1>
+        <p class="lead">Всё, что происходит в PowerFit: запуск новых программ, выгодные предложения и челленджи для участников.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="news-title">
+      <h2 id="news-title" class="visually-hidden">Список новостей</h2>
+      <div class="container">
+        <div class="filters">
+          <div class="field" style="flex:2">
+            <label for="news-search">Поиск</label>
+            <input id="news-search" type="search" placeholder="Например: марафон" autocomplete="off">
+          </div>
+          <div class="field" style="flex:0 0 auto">
+            <span class="label" id="cat-label">Категория</span>
+            <div class="chips" role="group" aria-labelledby="cat-label" id="cat-chips">
+              <button type="button" class="chip" data-cat="all" aria-pressed="true">Все</button>
+              <button type="button" class="chip" data-cat="programs" aria-pressed="false">Программы</button>
+              <button type="button" class="chip" data-cat="promo" aria-pressed="false">Акции</button>
+              <button type="button" class="chip" data-cat="marathon" aria-pressed="false">Марафоны</button>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-3" id="news-grid" aria-live="polite" aria-busy="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/core/store.js" defer></script>
+  <script src="js/core/services.js" defer></script>
+  <script src="js/core/auth.js" defer></script>
+  <script src="js/core/ui.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/pages/news.js" defer></script>
+</body>
+</html>

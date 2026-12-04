@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PowerFit — премиальный фитнес-клуб в Бишкеке</title>
+  <meta name="description" content="PowerFit: тренажёрный зал, групповые и персональные тренировки в Бишкеке. Абонементы в KGS, онлайн-запись, сертифицированные тренеры.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PowerFit — сила, которая меняет тебя">
+  <meta property="og:description" content="Абонементы, расписание и тренеры фитнес-клуба PowerFit в Бишкеке.">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="canonical" href="index.html">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6b00'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23000'%3EPF%3C/text%3E%3C/svg%3E">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"HealthClub","name":"PowerFit","description":"Фитнес-клуб в Бишкеке: тренажёрный зал, групповые и персональные тренировки.","priceRange":"300-30000 KGS","telephone":"+996 555 123 456","address":{"@type":"PostalAddress","addressLocality":"Бишкек","addressCountry":"KG"}}
+  </script>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" data-parallax="0.35" aria-hidden="true"></div>
+      <div class="hero-word" data-parallax="-0.15" aria-hidden="true">POWER</div>
+      <div class="container hero-content">
+        <span class="eyebrow">Фитнес-клуб · Бишкек</span>
+        <h1 id="hero-title">Сила, которая <span>меняет</span> тебя</h1>
+        <p class="lead">Тренажёрный зал, групповые программы и персональные тренировки с сертифицированными тренерами. Цены в KGS, запись онлайн, прогресс под контролем.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#plans">Выбрать абонемент</a>
+          <a class="btn btn-ghost" href="schedule.html">Смотреть расписание</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong data-count="1200" data-suffix="+">0</strong><span>активных клиентов</span></div>
+          <div><strong data-count="25">0</strong><span>сертифицированных тренеров</span></div>
+          <div><strong data-count="8">0</strong><span>лет работы в Бишкеке</span></div>
+          <div><strong data-count="40">0</strong><span>групповых занятий в неделю</span></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#advantages" aria-label="Прокрутить к преимуществам"></a>
+    </section>
+
+    <section class="section section-alt" id="advantages" aria-labelledby="adv-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Почему PowerFit</span>
+            <h2 id="adv-title" data-reveal>Клуб, где тренировки работают</h2>
+          </div>
+          <p data-reveal>Мы не продаём «волшебные» программы. Мы строим понятный путь: замеры, цель, план, контроль результата.</p>
+        </div>
+        <div class="grid grid-4">
+          <article class="card" data-tilt data-reveal style="--delay:0ms">
+            <div class="card-num">01</div>
+            <h3>Зал 1 200 м²</h3>
+            <p>Свободные веса, функциональная зона, кардио-ряд и отдельная зона растяжки.</p>
+          </article>
+          <article class="card" data-tilt data-reveal style="--delay:90ms">
+            <div class="card-num">02</div>
+            <h3>Тренеры с сертификатами</h3>
+            <p>Международные сертификаты NASM и ACE. Каждый тренер ведёт не больше 6 клиентов в группе персонально.</p>
+          </article>
+          <article class="card" data-tilt data-reveal style="--delay:180ms">
+            <div class="card-num">03</div>
+            <h3>Замеры прогресса</h3>
+            <p>Вес, объёмы и фото «до/после» в личном кабинете. Видно каждый шаг, а не только ощущения.</p>
+          </article>
+          <article class="card" data-tilt data-reveal style="--delay:270ms">
+            <div class="card-num">04</div>
+            <h3>Онлайн-запись</h3>
+            <p>Бронируйте занятия за пару кликов, отменяйте до начала и получайте уведомления в аккаунте.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="plans" aria-labelledby="plans-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Абонементы</span>
+            <h2 id="plans-title" data-reveal>Выберите свой формат</h2>
+          </div>
+          <p data-reveal>Все цены в KGS. Абонемент активируется сразу после оформления. Для оформления нужен аккаунт.</p>
+        </div>
+        <div class="grid grid-4" id="plans-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="trainers" aria-labelledby="trainers-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow" data-reveal>Команда</span>
+            <h2 id="trainers-title" data-reveal>Наши тренеры</h2>
+          </div>
+          <p data-reveal>Опыт, сертификаты и реальные результаты клиентов. Выбирайте тренера под свою задачу.</p>
+        </div>
+        <div class="grid grid-4" id="trainers-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="cta" data-reveal="scale">
+          <div>
+            <h2>Первый шаг — самый важный</h2>
+            <p>Запишитесь на бесплатную вводную консультацию и получите план под вашу цель.</p>
+          </div>
+          <a class="btn" href="contacts.html">Записаться на консультацию</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/core/store.js" defer></script>
+  <script src="js/core/services.js" defer></script>
+  <script src="js/core/auth.js" defer></script>
+  <script src="js/core/ui.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/pages/home.js" defer></script>
+</body>
+</html>

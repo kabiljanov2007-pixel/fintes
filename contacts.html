@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты PowerFit — адрес, карта, WhatsApp и телефон</title>
+  <meta name="description" content="Адрес, телефон +996, WhatsApp и карта фитнес-клуба PowerFit в Бишкеке. Оставьте заявку на консультацию.">
+  <meta property="og:title" content="Контакты PowerFit">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6b00'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23000'%3EPF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Свяжитесь с нами</span>
+        <h1>Контакты</h1>
+        <p class="lead">Приходите на бесплатную консультацию, напишите в WhatsApp или оставьте заявку — администратор свяжется с вами в течение рабочего дня.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="visually-hidden">Контактная информация и заявка</h2>
+      <div class="container grid grid-2" style="align-items:start">
+        <div class="stack">
+          <ul class="plain contact-list" id="contact-list" aria-busy="true"></ul>
+          <div class="row" style="margin-top:8px">
+            <a class="btn btn-primary" id="wa-link" href="#" rel="noopener">Написать в WhatsApp</a>
+            <a class="btn btn-ghost" id="tel-link" href="#">Позвонить</a>
+          </div>
+          <iframe class="map-frame" id="map" title="Карта: PowerFit на карте Бишкека" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <p class="muted" style="font-size:.85rem">Карта: © OpenStreetMap contributors.</p>
+        </div>
+
+        <div class="card" style="padding:32px" data-reveal>
+          <h3>Заявка на консультацию</h3>
+          <p class="muted">Укажите имя и номер в формате +996, мы перезвоним.</p>
+          <form id="lead-form" class="form" novalidate>
+            <div class="field">
+              <label for="lead-name">Имя</label>
+              <input id="lead-name" name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться" required>
+            </div>
+            <div class="field">
+              <label for="lead-phone">Телефон</label>
+              <input id="lead-phone" name="phone" type="tel" autocomplete="tel" placeholder="+996 555 123 456" required>
+            </div>
+            <div class="field">
+              <label for="lead-msg">Сообщение <span class="muted">(необязательно)</span></label>
+              <textarea id="lead-msg" name="message" maxlength="600" placeholder="Цель, опыт, удобное время"></textarea>
+            </div>
+            <label class="check"><input type="checkbox" name="consent"> Согласен на обработку персональных данных для связи со мной</label>
+            <div class="form-foot">
+              <button class="btn btn-primary btn-block" type="submit">Отправить заявку</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/core/store.js" defer></script>
+  <script src="js/core/services.js" defer></script>
+  <script src="js/core/auth.js" defer></script>
+  <script src="js/core/ui.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/pages/contacts.js" defer></script>
+</body>
+</html>

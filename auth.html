@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Вход и регистрация | PowerFit</title>
+  <meta name="description" content="Войдите или зарегистрируйтесь в PowerFit: абонементы, запись на занятия и личный кабинет.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6b00'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23000'%3EPF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1" class="auth-wrap">
+    <div class="container">
+      <div class="card auth-card" data-reveal>
+        <div class="brand" style="justify-content:center;margin-bottom:22px" aria-hidden="true">
+          <span class="brand-mark">PF</span><span class="brand-name">POWER<span>FIT</span></span>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Вход или регистрация">
+          <button class="tab" role="tab" id="tab-login" aria-selected="true" aria-controls="panel-login" type="button">Вход</button>
+          <button class="tab" role="tab" id="tab-register" aria-selected="false" aria-controls="panel-register" tabindex="-1" type="button">Регистрация</button>
+        </div>
+
+        <!-- Вход (клиенты и администраторы) -->
+        <form id="panel-login" class="form" role="tabpanel" aria-labelledby="tab-login" novalidate>
+          <div class="field">
+            <label for="login-email">E-mail</label>
+            <input id="login-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="login-password">Пароль</label>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" required>
+          </div>
+          <button class="btn btn-primary btn-block" type="submit">Войти</button>
+          <p class="muted" style="font-size:.88rem;margin:0">Администраторы входят через эту же форму и автоматически попадают в Admin Dashboard.</p>
+        </form>
+
+        <!-- Регистрация (всегда роль USER) -->
+        <form id="panel-register" class="form" role="tabpanel" aria-labelledby="tab-register" novalidate hidden>
+          <div class="field">
+            <label for="reg-name">Имя и фамилия</label>
+            <input id="reg-name" name="name" type="text" autocomplete="name" placeholder="Айбек Токтогулов" required>
+          </div>
+          <div class="field">
+            <label for="reg-email">E-mail</label>
+            <input id="reg-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+          </div>
+          <div class="field">
+            <label for="reg-phone">Телефон</label>
+            <input id="reg-phone" name="phone" type="tel" autocomplete="tel" placeholder="+996 555 123 456" required>
+            <span class="hint">Формат: +996 и 9 цифр</span>
+          </div>
+          <div class="field">
+            <label for="reg-password">Пароль</label>
+            <input id="reg-password" name="password" type="password" autocomplete="new-password" required>
+            <span class="hint">Минимум 8 символов, буквы и цифры</span>
+          </div>
+          <div class="field">
+            <label for="reg-password2">Повторите пароль</label>
+            <input id="reg-password2" name="password2" type="password" autocomplete="new-password" required>
+          </div>
+          <label class="check"><input type="checkbox" name="consent"> Я согласен на обработку персональных данных и с правилами клуба</label>
+          <button class="btn btn-primary btn-block" type="submit">Создать аккаунт</button>
+        </form>
+
+        <div class="demo-box" id="demo-box">
+          <strong style="color:var(--text)">Демо-доступ</strong><br>
+          Заполнить форму входа:
+          <button class="btn btn-ghost btn-sm" type="button" data-demo="demo">Клиент</button>
+          <button class="btn btn-ghost btn-sm" type="button" data-demo="admin">Администратор</button>
+          <div style="margin-top:8px">Демо-данные хранятся в браузере. Для продакшена этот блок нужно удалить.</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/core/store.js" defer></script>
+  <script src="js/core/services.js" defer></script>
+  <script src="js/core/auth.js" defer></script>
+  <script src="js/core/ui.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/pages/auth.js" defer></script>
+</body>
+</html>

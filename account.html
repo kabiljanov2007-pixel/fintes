@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Личный кабинет | PowerFit</title>
+  <meta name="description" content="Личный кабинет PowerFit: абонементы, записи на тренировки, прогресс и уведомления.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0b0b0d">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23ff6b00'/%3E%3Ctext x='16' y='22' font-size='13' font-family='Arial' font-weight='700' text-anchor='middle' fill='%23000'%3EPF%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Личный кабинет</span>
+        <h1 id="greet">Добро пожаловать</h1>
+        <p class="lead" id="sub"></p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:32px" aria-label="Данные кабинета">
+      <div class="container">
+        <div class="grid grid-4" id="acc-stats" aria-busy="true"></div>
+
+        <div class="grid grid-2" style="margin-top:24px">
+          <!-- Абонемент -->
+          <article class="card" style="padding:26px" data-reveal>
+            <h3>Абонемент</h3>
+            <div id="sub-box"></div>
+            <a class="btn btn-primary btn-sm" href="index.html#plans" style="margin-top:14px">Купить абонемент</a>
+          </article>
+
+          <!-- Прогресс -->
+          <article class="card" style="padding:26px" data-reveal>
+            <h3>Прогресс</h3>
+            <div id="progress-box"></div>
+            <form id="weight-form" class="form" novalidate style="margin-top:18px">
+              <div class="form-row">
+                <div class="field">
+                  <label for="w-date">Дата замера</label>
+                  <input id="w-date" name="date" type="date" required>
+                </div>
+                <div class="field">
+                  <label for="w-weight">Вес, кг</label>
+                  <input id="w-weight" name="weight" type="number" inputmode="decimal" step="0.1" min="30" max="300" placeholder="80.0" required>
+                </div>
+              </div>
+              <div class="form-foot"><button class="btn btn-ghost btn-sm" type="submit">Добавить замер</button></div>
+            </form>
+          </article>
+
+          <!-- Записи -->
+          <article class="card" style="padding:26px" data-reveal>
+            <h3>Тренировки</h3>
+            <div id="bookings-box"></div>
+            <a class="btn btn-ghost btn-sm" href="schedule.html" style="margin-top:14px">Записаться на занятие</a>
+          </article>
+
+          <!-- Уведомления -->
+          <article class="card" style="padding:26px" data-reveal>
+            <h3>Уведомления</h3>
+            <div id="notif-box"></div>
+          </article>
+
+          <!-- Профиль -->
+          <article class="card" style="padding:26px" data-reveal>
+            <h3>Профиль</h3>
+            <form id="profile-form" class="form" novalidate>
+              <div class="field">
+                <label for="p-name">Имя и фамилия</label>
+                <input id="p-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="p-email">E-mail</label>
+                <input id="p-email" type="email" disabled>
+                <span class="hint">E-mail меняется через администрацию клуба</span>
+              </div>
+              <div class="field">
+                <label for="p-phone">Телефон</label>
+                <input id="p-phone" name="phone" type="tel" autocomplete="tel" placeholder="+996 555 123 456" required>
+              </div>
+              <div class="form-foot"><button class="btn btn-primary btn-sm" type="submit">Сохранить профиль</button></div>
+            </form>
+          </article>
+
+          <!-- Пароль -->
+          <article class="card" style="padding:26px" data-reveal>
+            <h3>Смена пароля</h3>
+            <form id="password-form" class="form" novalidate>
+              <div class="field">
+                <label for="pw-current">Текущий пароль</label>
+                <input id="pw-current" name="current" type="password" autocomplete="current-password" required>
+              </div>
+              <div class="field">
+                <label for="pw-new">Новый пароль</label>
+                <input id="pw-new" name="next" type="password" autocomplete="new-password" required>
+                <span class="hint">Минимум 8 символов, буквы и цифры</span>
+              </div>
+              <div class="field">
+                <label for="pw-repeat">Повторите новый пароль</label>
+                <input id="pw-repeat" name="repeat" type="password" autocomplete="new-password" required>
+              </div>
+              <div class="form-foot"><button class="btn btn-ghost btn-sm" type="submit">Обновить пароль</button></div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="js/core/store.js" defer></script>
+  <script src="js/core/services.js" defer></script>
+  <script src="js/core/auth.js" defer></script>
+  <script src="js/core/ui.js" defer></script>
+  <script src="js/core/layout.js" defer></script>
+  <script src="js/pages/account.js" defer></script>
+</body>
+</html>
